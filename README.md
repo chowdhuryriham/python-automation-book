@@ -57,14 +57,6 @@ The first run of a script takes a few seconds while uv downloads its libraries; 
 
 `send_report.py` and `chat_alert.py` read your email app password and webhook URL from a `.env` file on your own computer (Chapter 6). Never paste real passwords into a script, and never upload your `.env` file anywhere.
 
-## Support this project
-
-Everything here is free and always will be. If it saved you time or helped you pass, you can leave a small **voluntary** gift to say thanks. It is never required.
-
-<img src="support-qr.png" alt="QR code: scan with your bank's app to send a gift to Riham Chowdhury" width="180">
-
-Scan the code with your bank's app. You can also help for free: **star this repository**, share it with a friend, or leave an honest review of the book on Amazon.
-
 ## Found a problem?
 
 Libraries and websites change. If a script stops working, open an [issue](https://github.com/chowdhuryriham/python-automation-book/issues) with the script name and the error message, and we will update the code here.
