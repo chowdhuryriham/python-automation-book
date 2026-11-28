@@ -4,6 +4,7 @@ All **22 ready-to-run scripts** from the book *Python Automation for Non-Program
 
 **Website:** https://chowdhuryriham.github.io/python-automation-book/
 **Get the book:** [search on Amazon](https://www.amazon.com/s?k=Python+Automation+for+Non-Programmers+Riham+Chowdhury)
+**Free 3-page sample (PDF):** [samples/Python-Automation_free-3-page-sample.pdf](samples/Python-Automation_free-3-page-sample.pdf), free to print for personal, family and classroom use.
 
 ---
 
