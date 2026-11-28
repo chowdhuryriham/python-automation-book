@@ -20,6 +20,6 @@ def read_headlines(url: str) -> list[str]:
 
 
 if __name__ == "__main__":
-    titles = read_headlines("https://example.com")
+    titles = read_headlines("https://quotes.toscrape.com/js/")
     for n, title in enumerate(titles, start=1):
         print(f"{n}. {title}")
